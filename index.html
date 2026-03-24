@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Не того большинство из вас боится</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #fafafa;
+            color: #111;
+            line-height: 1.6;
+            padding: 20px 15px;
+        }
+
+        .newspaper {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 25px 20px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+        }
+
+        /* Шапка */
+        .masthead {
+            border-top: 3px solid #000;
+            border-bottom: 1px solid #000;
+            padding: 12px 0;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .masthead-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        /* Заголовок */
+        h1 {
+            font-size: 26px;
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: -0.3px;
+        }
+
+        /* Подзаголовки */
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 28px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #000;
+        }
+
+        h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-top: 22px;
+            margin-bottom: 12px;
+        }
+
+        /* Абзацы */
+        p {
+            margin-bottom: 14px;
+            font-size: 15px;
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        /* Цитаты и акценты */
+        .lead {
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            margin-bottom: 22px;
+            padding: 15px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .highlight-box {
+            background: #f5f5f5;
+            border-left: 3px solid #000;
+            padding: 15px 18px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-size: 15px;
+        }
+
+        /* Важные выделения */
+        .warning {
+            background: #000;
+            color: #fff;
+            padding: 2px 6px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        strong {
+            font-weight: 700;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        /* Блок эфира */
+        .broadcast-block {
+            border: 2px solid #000;
+            padding: 18px;
+            margin: 25px 0;
+            background: #fafafa;
+        }
+
+        .broadcast-header {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #000;
+            font-weight: 700;
+        }
+
+        .broadcast-subheader {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #444;
+            font-size: 14px;
+        }
+
+        .broadcast-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .broadcast-list li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #bbb;
+            font-size: 14px;
+            position: relative;
+            padding-left: 20px;
+            line-height: 1.5;
+        }
+
+        .broadcast-list li:last-child {
+            border-bottom: none;
+        }
+
+        .broadcast-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .broadcast-bonus {
+            margin-top: 15px;
+            padding-top: 12px;
+            border-top: 2px solid #000;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        /* Футер */
+        .footer {
+            border-top: 1px solid #000;
+            padding-top: 15px;
+            margin-top: 30px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        /* Адаптив для очень маленьких экранов */
+        @media (max-width: 400px) {
+            .newspaper {
+                padding: 20px 15px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+
+            .broadcast-list li {
+                font-size: 13px;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <article class="newspaper">
+        <!-- Шапка -->
+        <div class="masthead">
+            <div class="masthead-label">Срочно: рыдания закупщиков и продажников разбудили медведей в Гималаях</div>
+        </div>
+
+        <!-- Заголовок -->
+        <h1>Не того большинство из вас боится</h1>
+
+        <!-- Лид -->
+        <p class="lead">
+            Смысла бояться блокировок нет, если вы в целом умеете работать на современном рынке. Блокировка касается каких-то определённых каналов трафика.
+        </p>
+
+        <!-- Главная мысль -->
+        <h2>Главная мысль: страшна не блокировка</h2>
+
+        <div class="highlight-box">
+            <p><strong>Если у вас от мысли, что один из каналов связи уходит, дрожат колени — это red flag.</strong> Потому что это говорит о том, что вы не умеете полноценно работать с другими каналами связи.</p>
+        </div>
+
+        <p>Это значит, что продажники не умеют переводить своих блогеров в другие социальные сети. Это значит, что закупщики не могут находить клиентов своему клиенту для увеличения продаж в других социальных сетях.</p>
+
+        <p><strong>Вот о чём нужно переживать на самом деле.</strong></p>
+
+        <!-- Почему блокировки — это возможность -->
+        <h2>Почему блокировки — это возможность</h2>
+
+        <p>Когда вы знаете, как работать во всех социальных сетях и при этом эффективно и результативно для клиента выстраивать всю его работу там, вам никакая блокировка не страшна.</p>
+
+        <p><strong>Наоборот, вы каждой блокировке радуетесь, как маленький ребёнок.</strong> Потому что это значит, что клиент будет переводить свой бизнес в другую социальную сеть.</p>
+
+        <p>Люди как вели бизнес, так и будут его вести. И даже со всеми сложностями им всё равно придётся использовать каналы трафика, которые есть, будут и даже которые заблокировали.</p>
+
+        <p><strong>Но проводником во все эти каналы связи с точки зрения результата для клиента можете быть только вы как специалист.</strong></p>
+
+        <!-- Что не так с рынком -->
+        <h2>Что не так с рынком в 2026 году</h2>
+
+        <p>Страшна не сама блокировка. Страшно то, что <span class="warning">большинство специалистов уже в 2025 году не соответствовали развитию рынка.</span></p>
+
+        <div class="highlight-box">
+            <p><em>Для меня до сих пор дико, что многие по старинке работают только в Instagram и Telegram, не зная, с какими новыми форматами можно работать даже внутри этих социальных сетей.</em></p>
+        </div>
+
+        <p>Настал 2026 год, а у этих людей паника: если Telegram закроют — всё, я потеряю работу.</p>
+
+        <p><strong>Но рынок ещё в 2025 году показал, что вы не соответствуете.</strong></p>
+
+        <p>Сейчас любой бизнес, который продвигается только в этих каналах и при этом не работает вглубину и на качество процессов, ведущих к результату, — <strong>это бесполезно.</strong></p>
+
+        <p>Поэтому бояться нужно не блокировок, а того, что <strong>вы не соответствуете тому, что нужно клиенту и рынку.</strong></p>
+
+        <!-- Посредничество vs экспертность -->
+        <h2>Посредничество vs экспертность</h2>
+
+        <div class="highlight-box">
+            <p style="margin-bottom: 10px;"><strong>Пример поверхностного подхода:</strong></p>
+            <p>Если вы продажник, который просто находит рекламодателей своему блогеру, чтобы тот заработал и вы вместе с ним — это максимально посреднический функционал.</p>
+        </div>
+
+        <p><strong>Пример экспертного подхода:</strong></p>
+
+        <p>Но если вы знаете, как перевести клиента в другие социальные сети, как выстроить эту работу прибыльно для вас обоих, если вы умеете работать с другими аспектами рынка, потому что вы часть рынка рекламы и маркетинга — вы должны в этом разбираться.</p>
+
+        <p>А не быть поверхностным специалистом, который делает только 1, 2, 3, 4, 5.</p>
+
+        <!-- Блок эфира -->
+        <div class="broadcast-block">
+            <div class="broadcast-header">📺 Эфир на следующей неделе</div>
+            <div class="broadcast-subheader">С экспертом, которого я считаю одним из сильнейших на рекламном рынке</div>
+            
+            <p style="margin-bottom: 12px; font-weight: 600;">Что разберём на эфире:</p>
+            
+            <ul class="broadcast-list">
+                <li>Полноценный прогноз: что будет с разными социальными сетями и мессенджерами</li>
+                <li>Что делать с блокировками и как на них работать</li>
+                <li>Что делать продажникам в текущей ситуации</li>
+                <li>Что делать закупщикам для увеличения дохода</li>
+                <li>Как переводить бизнес клиентов в другие соцсети</li>
+                <li>Как выстроить работу прибыльно для обеих сторон</li>
+            </ul>
+
+            <div class="broadcast-bonus">🎁 Бонусы: чек-листы и дополнительные материалы</div>
+        </div>
+
+        <!-- Выбор -->
+        <h2>Выбор, который стоит перед каждым</h2>
+
+        <p><strong>Любые изменения — это либо рост дохода, либо верная гибель.</strong></p>
+
+        <p>И только вы выбираете, какой вариант вам подходит.</p>
+
+        <p>На эфире расскажем, как развиваться в текущем рынке, что вы должны уметь и знать. Вы прям на эфире и после него соберёте полную картину, как вам работать в 2026 году и последующих годах.</p>
+
+        <p><strong>Потому что переход уже произошёл в 2025 году.</strong></p>
+
+        <p>Сейчас всё, что от вас нужно, — просто трезво посмотреть на ситуацию. Всё.</p>
+
+        <!-- Футер -->
+        <div class="footer">
+            Завтра — продолжение: что нужно рынку в целом и что нужно вашим клиентам от вас
+        </div>
+    </article>
+</body>
+</html>
